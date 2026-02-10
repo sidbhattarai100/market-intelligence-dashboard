@@ -1,8 +1,8 @@
 """
 Premium Market Intelligence Dashboard Generator
-Creates a production-grade, visually stunning dashboard with advanced frontend features
 """
 
+### lOADING NECESSARY Libraries
 import pandas as pd
 import numpy as np
 import json
@@ -91,7 +91,6 @@ def load_and_transform_data():
     }
 
 def generate_premium_dashboard(data):
-    """Generate the premium dashboard HTML"""
     
     # Prepare chart data
     ts_labels = [f"{row['Month Name']} '{str(row['Year'])[-2:]}" for _, row in data['time_series'].iterrows()]
@@ -836,7 +835,6 @@ def generate_premium_dashboard(data):
     return html
 
 def main():
-    """Main execution"""
     print("=" * 70)
     print("🎨 PREMIUM MARKET INTELLIGENCE DASHBOARD GENERATOR")
     print("=" * 70)
@@ -860,7 +858,6 @@ def main():
     print("🎉 SUCCESS!")
     print("=" * 70)
     print()
-    print(f"📊 Your Dashboard:")
     print(f"   • Revenue: ${data['revenue']/1e6:.2f}M")
     print(f"   • Orders: {data['orders']:,}")
     print(f"   • Customers: {data['customers']:,}")
