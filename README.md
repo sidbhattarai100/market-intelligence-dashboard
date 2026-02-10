@@ -19,12 +19,6 @@ This project demonstrates a complete **Extract, Transform, Load (ETL)** pipeline
 - 📱 **Responsive Design** - Works on desktop, tablet, and mobile
 - ⚡ **High Performance** - Optimized rendering and smooth animations
 
-## 🖼️ Screenshots
-
-### Dashboard Overview
-![Dashboard](screenshot.png)
-*Modern, cyberpunk-inspired dashboard with real-time metrics*
-
 ### Key Performance Indicators
 - Total Revenue with YoY growth
 - Profit Margins and trends
@@ -164,8 +158,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
+- GitHub: (https://github.com/sidbhattarai100)
 
 ## 🙏 Acknowledgments
 
@@ -173,15 +166,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Chart.js for beautiful visualizations
 - The open-source community
 
-## 📞 Contact
-
-Have questions or suggestions? Feel free to:
-- Open an issue
-- Submit a pull request
-- Reach out on LinkedIn
-
----
-
-⭐ **Star this repository if you found it helpful!**
 
 Made with ❤️ and Python
