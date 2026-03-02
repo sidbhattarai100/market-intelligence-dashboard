@@ -157,7 +157,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Siddhartha Bhattarai**
 - GitHub: (https://github.com/sidbhattarai100)
 
 ## 🙏 Acknowledgments
